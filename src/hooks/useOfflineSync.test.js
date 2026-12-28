@@ -105,7 +105,7 @@ vi.mock('firebase/firestore', () => ({
 const entry = { localId: 'queued-1', userId: 'citizen-1', title: 'Lamp', description: 'Out', category: 'Lights', address: 'Market Road' }
 const issue = `issues/${entry.localId}`
 const receipt = `users/${entry.userId}/offlineComplaintReceipts/${entry.localId}`
-const counter = 'counters/issueCounter'
+const counter = 'counters/issueCounter_2026'
 const eventCount = () => runtime.store.history.filter(({ key }) => key.startsWith(`${issue}/events/`)).length
 const notices = () => runtime.store.history.filter(({ key }) => key.startsWith?.('notifications/')).map(({ data }) => data)
 

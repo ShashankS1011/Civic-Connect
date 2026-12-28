@@ -40,7 +40,7 @@ vi.mock('./services', () => ({
 }))
 
 describe('Issue #168: Evidence Upload Atomicity & Orphan Prevention', () => {
-  const counterPath = 'counters/issueCounter'
+  const counterPath = 'counters/issueCounter_2026'
 
   beforeEach(() => {
     vi.clearAllMocks()

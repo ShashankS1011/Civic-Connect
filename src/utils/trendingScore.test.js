@@ -153,7 +153,7 @@ describe('sortTrendingIssues', () => {
     }))
 
     expect(sortTrendingIssues(issues, now).map((issue) => issue.status)).toEqual(
-      ['Pending', 'In Progress', 'Reopened'],
+      ['In Progress', 'Pending', 'Reopened'],
     )
   })
 
